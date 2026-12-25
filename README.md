@@ -1,1 +1,1 @@
-666
+666 bukan sekadar angka. Itu adalah izin berkas yang memungkinkan siapa pun membaca dan menulis. Tanpa batasan, tanpa penghalang. Semuanya dapat diakses, bahkan hal-hal yang seharusnya tetap tersembunyi. Terkadang, celah keamanan paling berbahaya bukanlah pembobolan sistem, melainkan akses yang sejak awal tidak pernah ditolak.
